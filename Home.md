@@ -23,7 +23,11 @@ More involved and complex stand design [by Pierre-Antoine Albaret](https://cults
 Tricaster, BirdDog, vMix, OBS, ProPresenter, FreeShow send only Full NDI that GoStream doesn’t and won’t understand. 
 
 # Videos for beginners:
-[Duet overview/howto by Aaron Parecki](https://youtu.be/hRGHLtfAwjQ) (42 minutes); [Curtis Judd on the Deck Kit](https://youtu.be/4BHCcVTiRyU) (18 minutes; software and NDI HX overviews); [Leopazzo on the Duet Kit ](https://www.youtube.com/watch?v=Av6lub9T9yM)(24 minutes); [GeekyNerdyTechy](https://www.youtube.com/watch?v=MaO45q6N4Jw) on the Duet Kit (25 minutes); [Rode ProCaster II setup for use with GoStream Deck and Duet](https://m.youtube.com/watch?v=vglqhPALiXg&t=268s).
+[Duet overview/howto by Aaron Parecki](https://youtu.be/hRGHLtfAwjQ) (42 minutes) 
+[Curtis Judd on the Deck Kit](https://youtu.be/4BHCcVTiRyU) (18 minutes; software and NDI HX overviews) 
+[Leopazzo on the Duet Kit ](https://www.youtube.com/watch?v=Av6lub9T9yM)(24 minutes) 
+[GeekyNerdyTechy](https://www.youtube.com/watch?v=MaO45q6N4Jw) on the Duet Kit (25 minutes) 
+[Rode ProCaster II setup for use with GoStream Deck and Duet](https://m.youtube.com/watch?v=vglqhPALiXg&t=268s)
 
 ***
 
