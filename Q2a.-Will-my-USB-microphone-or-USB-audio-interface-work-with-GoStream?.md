@@ -1,1 +1,0 @@
-A2a. No. UVC is UVC, and UAC is UAC, and support of one does not guarantee support of the other. GoStream supports only UVC input and only at limited resolutions and framerates. So no, your USB audio interface or USB microphone, or USB wireless microphone system WILL NOT WORK, period. Use analog audio inputs (MIC1, MIC2) or feed sound from your cameras.
