@@ -1,2 +1,38 @@
 Welcome to Osee GoStream video switchers FAQ!
-This wiki contains frequently asked questions, answers, tips and solutions to common problems
+This wiki contains frequently asked questions, answers, tips and solutions to common problems.
+
+Frequently Asked Questions about Osee GoStream Video witchers (firmware 2.x.x) 
+by Ignat Solovey. Version 2025.03.10. A slightly obsolete official manual by Osee is [here](https://drive.google.com/file/d/1TEIYqr3yheDNyGu0rw3sKRhIE6z4soHR/view?usp=sharing). [How to connect to OBS](https://docs.google.com/document/d/1od_qmabsl8IhtXLUckwC8NbNUi4593eo8qbS0ISJnZo/).
+
+Windows software [here](https://dyor.ru/gsdwinsoft120installer.zip). Mac software [here](https://dyor.ru/gsdmacsoft120installer.zip). Current firmware [here](https://dyor.ru/gsdfw214.zip). Guide in [Q12](https://docs.google.com/document/d/1pD_XA1s-hmBTWJNvuJbtYXO3kA4RqFOdjyqE76dGR5Q/edit#heading=h.hpihplm143d) and [Q13](https://docs.google.com/document/d/1pD_XA1s-hmBTWJNvuJbtYXO3kA4RqFOdjyqE76dGR5Q/edit#heading=h.mslk80k7neqy).
+Click blue links to download. Current firmware is required to use the software. 
+➡️THE SOFTWARE DOES NOT AND WILL NOT SHOW VIDEO FEED OR MULTIVIEW ⬅️
+🔧🔵 Official STL files for 3D-printed stands [here](https://dyor.ru/GoStreamStands.zip) or [here](https://drive.google.com/file/d/1iQfEn3DiGDgckFAsnTC1NQEaRKPjBdEH/view?fbclid=IwY2xjawGalk5leHRuA2FlbQIxMQABHZEY7ukVbR4cGP9IjF40qGW53Fcz5_xqW3oUZAr2_HfOtdjqtGdU0hNTWA_aem_8piOK4dKAejT6k0kGgBfZg) (free of charge, may need some tweaking). 
+More involved and complex stand design [by Pierre-Antoine Albaret](https://cults3d.com/en/3d-model/tool/osee-gostream-duet-monitor-accesories-screwable-support) (also free of charge but requires additional materials, read the description there!).
+
+IF YOU HAVE A DUET, YOU ALREADY HAVE THE NDI HX LICENSE, AND IT’S ACTIVATED!
+Tricaster, BirdDog, vMix, OBS, ProPresenter, FreeShow send only Full NDI that GoStream doesn’t and won’t understand. 
+
+Videos for beginners: [Duet overview/howto by Aaron Parecki](https://youtu.be/hRGHLtfAwjQ) (42 minutes); [Curtis Judd on the Deck Kit](https://youtu.be/4BHCcVTiRyU) (18 minutes; software and NDI HX overviews); [Leopazzo on the Duet Kit ](https://www.youtube.com/watch?v=Av6lub9T9yM)(24 minutes); [GeekyNerdyTechy](https://www.youtube.com/watch?v=MaO45q6N4Jw) on the Duet Kit (25 minutes); [Rode ProCaster II setup for use with GoStream Deck and Duet](https://m.youtube.com/watch?v=vglqhPALiXg&t=268s).
+
+Devices here are also called GSD or the Deck, or the Duet. 
+ 
+GoStream X3 is not meant to be sold outside China, so it is not actually covered in this FAQ (yet). 
+
+GoStream M2 info is [here (Q60)](https://docs.google.com/document/d/1pD_XA1s-hmBTWJNvuJbtYXO3kA4RqFOdjyqE76dGR5Q/edit#heading=h.43iv9fldeqm3).   
+OBS, vMix, ProPresenter, H2R Graphics, Overlays Uno, Bitfocus Companion, restreaming services, YouTube, Vimeo, Zoom, MS Teams, Google Meet, Rumble, Dailymotion, Xsplit, Streamyard, Facecast, Facebook, Blackmagic and Roland devices, sound boards, wireless video transmission, monitors, microphones and other things not directly related to Osee GoStream devices are beyond the scope of this document unless partially covered here. The author is neither a clairvoyant nor a mind reader. 
+**# > > > Please pay attention while reading!**
+
+Statement of the conflict of interest: the author is involved with Osee Technology, Ltd., but not to a degree detrimental to fair judgment.  
+
+The author is not involved with any other company mentioned in this document.
+
+Estas preguntas frecuentes existen solo en inglés. No sé español lo suficiente como para escribir textos tan complejos. [Breve repaso al Gostream Duet](https://youtu.be/Acss-y3xIGM) en castellano (10 minutos).
+
+Estas perguntas frequentes existem apenas em inglês. Não conheço bem o português para escrever textos tão complexos. 
+
+यह अक्सर पूछे जाने वाले प्रश्न केवल अंग्रेजी में मौजूद हैं। मैं भारत की भाषाओं को बिल्कुल नहीं जानता।.
+
+[Duet Video Anleitung auf Deutsch von Wolfgang Bogler.](https://www.facebook.com/share/v/WEJiZGmt4mSx2Dxx/?mibextid=oFDknk)
+
+На русскоязычную версию документации спроса пока не наблюдается. Уточняющие вопросы по-русски и на других славянских языках можно задавать мне напрямую в личку на ФБ или в Telegram (@dyorr). Начиная с прошивки 2.1.3 есть русскоязычное меню, исправленное в 2.1.4. [Подробный русскоязычный видеообзор от Кирилла Носова](https://youtu.be/5pxG9n4Hmd8). Подпишитесь на канал: [t.me/oseegostream](http://t.me/oseegostream)
