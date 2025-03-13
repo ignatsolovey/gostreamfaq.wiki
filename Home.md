@@ -1,6 +1,8 @@
 Welcome to Osee GoStream video switchers FAQ by Ignat Solovey!
 This wiki contains frequently asked questions, answers, tips and solutions to common problems.
 
+Table of contents is on the right in Pages section.
+
 Firmware 2.0.0 to 2.2.0 
 Version 2025.03.12. A slightly obsolete official manual by Osee is [here](https://drive.google.com/file/d/1TEIYqr3yheDNyGu0rw3sKRhIE6z4soHR/view?usp=sharing). 
 
