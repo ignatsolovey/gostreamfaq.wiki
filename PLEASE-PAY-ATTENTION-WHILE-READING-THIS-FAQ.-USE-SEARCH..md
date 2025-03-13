@@ -29,7 +29,6 @@ GoStream X3 is not meant to be sold outside China, so it is not actually covered
 
 GoStream M2 info is [here (Q60)](https://docs.google.com/document/d/1pD_XA1s-hmBTWJNvuJbtYXO3kA4RqFOdjyqE76dGR5Q/edit#heading=h.43iv9fldeqm3).   
 OBS, vMix, ProPresenter, H2R Graphics, Overlays Uno, Bitfocus Companion, restreaming services, YouTube, Vimeo, Zoom, MS Teams, Google Meet, Rumble, Dailymotion, Xsplit, Streamyard, Facecast, Facebook, Blackmagic and Roland devices, sound boards, wireless video transmission, monitors, microphones and other things not directly related to Osee GoStream devices are beyond the scope of this document unless partially covered here. The author is neither a clairvoyant nor a mind reader. 
-**# Please pay attention while reading!**
 
 Statement of the conflict of interest: the author is involved with Osee Technology, Ltd., but not to a degree detrimental to fair judgment.  
 
