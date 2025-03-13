@@ -8,7 +8,7 @@ Version 2025.03.12. A slightly obsolete official manual by Osee is [here](https:
 
 # [How to connect to OBS in Windows](https://github.com/ignatsolovey/gostreamfaq/wiki/Q3.-PC-CONNECTION%3F-Can-I-connect-my-Deck-Duet-to-a-computer%3F-Can-I-use-it-with-OBS,-vMix,-Resolume,-Skype,-Zoom,-MS-Teams,-Google-Meet,-Jitsi-Meet-or-other-software-and-services%3F#how-to-connect-gostream-to-obs-in-windows).
 
-# Windows software [here](https://dyor.ru/gsdwinsoft120installer.zip). Mac software [here](https://dyor.ru/gsdmacsoft120installer.zip). Current firmware [here](https://dyor.ru/gsdfw214.zip). Guide in [Q12](https://docs.google.com/document/d/1pD_XA1s-hmBTWJNvuJbtYXO3kA4RqFOdjyqE76dGR5Q/edit#heading=h.hpihplm143d) and [Q13](https://docs.google.com/document/d/1pD_XA1s-hmBTWJNvuJbtYXO3kA4RqFOdjyqE76dGR5Q/edit#heading=h.mslk80k7neqy).
+# Windows software [here](https://dyor.ru/gsdwinsoft120installer.zip). Mac software [here](https://dyor.ru/gsdmacsoft120installer.zip). Current firmware [here](https://dyor.ru/gsdfw214.zip). Guide in [Q12](https://docs.google.com/document/d/1pD_XA1s-hmBTWJNvuJbtYXO3kA4RqFOdjyqE76dGR5Q/edit#heading=h.hpihplm143d) and [Q13](https://github.com/ignatsolovey/gostreamfaq/wiki/Q13.-PC-MAC-SOFTWARE!-Is-there-a-PC-Mac-Android-iOS-software-to-control-the-GoStream-Deck,-equivalent-to-ATEM-Software-control%3F-Are-Elgato-Streamdeck-and-Bitfocus-Companion-supported%3F-I-also-would-like-something-like-MixEffect-or-at-least-some-other-way-to-control-my-Deck-wirelessly-from-a-tablet-or-a-smartphone.).
 
 Click blue links to download. Current firmware is required to use the software. 
 
