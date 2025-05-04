@@ -3,7 +3,7 @@ This wiki contains frequently asked questions, answers, tips and solutions to co
 
 Table of contents is on the right in Pages section.
 
-Firmware 2.x.x. If you have 1.x.x firmware, do update, you're missing out on lots of useful improvements.\ A slightly obsolete official manual by Osee is [here](https://drive.google.com/file/d/1TEIYqr3yheDNyGu0rw3sKRhIE6z4soHR/view?usp=sharing). 
+Firmware 2.x.x. If you have 1.x.x firmware, do update, you're missing out on lots of useful improvements. \ A slightly obsolete official manual by Osee is [here](https://drive.google.com/file/d/1TEIYqr3yheDNyGu0rw3sKRhIE6z4soHR/view?usp=sharing). 
 
 # [How to connect to OBS in Windows](https://github.com/ignatsolovey/gostreamfaq/wiki/Q03.-PC-CONNECTION%3F-Can-I-connect-my-Deck-Duet-to-a-computer%3F-Can-I-use-it-with-OBS,-vMix,-Resolume,-Zoom,-MS-Teams,-Google-Meet,-Jitsi-Meet-or-other-software-and-services%3F#How-to-connect-gostream-to-obs-in-windows).
 
