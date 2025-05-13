@@ -39,7 +39,7 @@ Devices here are also called GSD or the Deck, or the Duet.
  
 GoStream X3 is not meant to be sold outside China, so it is not actually covered in this FAQ (yet). 
 
-GoStream M2 info is [here (Q60)](https://docs.google.com/document/d/1pD_XA1s-hmBTWJNvuJbtYXO3kA4RqFOdjyqE76dGR5Q/edit#heading=h.43iv9fldeqm3).   
+GoStream M2 info is [here (Q60)](https://github.com/ignatsolovey/gostreamfaq/wiki/Q60.-GoStream-M2%3F-What-is-it-and-what-can-it-do%3F).   
 OBS, vMix, ProPresenter, H2R Graphics, Overlays Uno, Bitfocus Companion, restreaming services, YouTube, Vimeo, Zoom, MS Teams, Google Meet, Rumble, Dailymotion, Xsplit, Streamyard, Facecast, Facebook, Blackmagic and Roland devices, sound boards, wireless video transmission, monitors, microphones and other things not directly related to Osee GoStream devices are beyond the scope of this document unless partially covered here. The author is neither a clairvoyant nor a mind reader. 
 
 Statement of the conflict of interest: the author is involved with Osee Technology, Ltd., but not to a degree detrimental to fair judgment.  
@@ -54,4 +54,4 @@ Estas perguntas frequentes existem apenas em inglês. Não conheço bem o portug
 
 [Duet Video Anleitung auf Deutsch von Wolfgang Bogler.](https://www.facebook.com/share/v/WEJiZGmt4mSx2Dxx/?mibextid=oFDknk)
 
-На русскоязычную версию документации спроса пока не наблюдается. Уточняющие вопросы по-русски и на других славянских языках можно задавать мне напрямую в личку на ФБ или в Telegram (@dyorr). Начиная с прошивки 2.1.3 есть русскоязычное меню, исправленное в 2.1.4. [Подробный русскоязычный видеообзор от Кирилла Носова](https://youtu.be/5pxG9n4Hmd8). Подпишитесь на канал: [t.me/oseegostream](http://t.me/oseegostream)
+На русскоязычную версию документации спроса пока не наблюдается. Уточняющие вопросы по-русски и на других славянских языках можно задавать мне напрямую в личку на ФБ или в Telegram (@dyorr). Начиная с прошивки 2.1.3 есть русскоязычное меню, исправленное в последующих версиях. [Подробный русскоязычный видеообзор от Кирилла Носова](https://youtu.be/5pxG9n4Hmd8). Подпишитесь на канал: [t.me/oseegostream](http://t.me/oseegostream)
