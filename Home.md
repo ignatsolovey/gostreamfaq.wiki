@@ -14,7 +14,7 @@ Click blue links to download. Current firmware is required to use the software.
 
  # THE SOFTWARE DOES NOT AND WILL NOT SHOW VIDEO FEED OR MULTIVIEW 
 
-🔧🔵 Official STL files for 3D-printed stands for the Deck/Duet [here](https://dyor.ru/GoStreamStands.zip) or [here](https://drive.google.com/file/d/1iQfEn3DiGDgckFAsnTC1NQEaRKPjBdEH/view?fbclid=IwY2xjawGalk5leHRuA2FlbQIxMQABHZEY7ukVbR4cGP9IjF40qGW53Fcz5_xqW3oUZAr2_HfOtdjqtGdU0hNTWA_aem_8piOK4dKAejT6k0kGgBfZg) (free of charge, may need some tweaking). 
+🔧🔵 Official STL files for 3D-printed stands for the Deck/Duet [here](https://dyor.ru/GoStreamStands.zip) or [here](https://drive.google.com/file/d/1iQfEn3DiGDgckFAsnTC1NQEaRKPjBdEH/view), or [here](https://archive.org/details/go-stream-stands) (free of charge, may need some tweaking). 
 
 More involved and complex stand design [by Pierre-Antoine Albaret](https://cults3d.com/en/3d-model/tool/osee-gostream-duet-monitor-accesories-screwable-support) (also free of charge but requires additional materials, read the description there!).
 
