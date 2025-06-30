@@ -1,5 +1,6 @@
 Welcome to Osee GoStream video switchers FAQ by Ignat Solovey!
 This wiki contains frequently asked questions, answers, tips and solutions to common problems.
+Currently the FAQ author can be found on Facebook as Egon Nachtigal because the original profile was suspended for dubious reasons.
 
 Table of contents is on the right in Pages section.
 
