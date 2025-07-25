@@ -21,7 +21,7 @@ Click blue links to download. Current firmware is required to use the software.
 
 🔧🔵 [Another Duet stand ](https://makerworld.com/models/1614459)by Bryan E. Duke
 
-🔧🔵 **Duet 8 ISO official stand** [here](https://drive.google.com/file/d/1DBznkPmCyoDeiLLxS1u-gBgtObq2pVz7/view?usp=sharing) or [here](https://archive.org/details/duet8iso3dstands).
+🔧🎱 **Duet 8 ISO official stand** [here](https://drive.google.com/file/d/1DBznkPmCyoDeiLLxS1u-gBgtObq2pVz7/view?usp=sharing) or [here](https://archive.org/details/duet8iso3dstands).
 
 # **IF YOU HAVE A DUET, YOU ALREADY HAVE THE NDI HX LICENSE, AND IT’S ACTIVATED!**
 
