@@ -17,9 +17,11 @@ Click blue links to download. Current firmware is required to use the software.
 
 🔧🔵 Official STL files for 3D-printed stands for the Deck/Duet [here](https://dyor.ru/GoStreamStands.zip) or [here](https://drive.google.com/file/d/1iQfEn3DiGDgckFAsnTC1NQEaRKPjBdEH/view), or [here](https://archive.org/details/go-stream-stands) (free of charge, may need some tweaking). 
 
-More involved and complex stand design [by Pierre-Antoine Albaret](https://cults3d.com/en/3d-model/tool/osee-gostream-duet-monitor-accesories-screwable-support) (also free of charge but requires additional materials, read the description there!).
+🔧🔵 More involved and complex stand design [by Pierre-Antoine Albaret](https://cults3d.com/en/3d-model/tool/osee-gostream-duet-monitor-accesories-screwable-support) (also free of charge but requires additional materials, read the description there!).
 
-Duet 8 ISO official stand [here](https://drive.google.com/file/d/1DBznkPmCyoDeiLLxS1u-gBgtObq2pVz7/view?usp=sharing) or [here](https://archive.org/details/duet8iso3dstands).
+🔧🔵 [Another Duet stand ](https://makerworld.com/models/1614459)by Bryan E. Duke
+
+🔧🔵 **Duet 8 ISO official stand** [here](https://drive.google.com/file/d/1DBznkPmCyoDeiLLxS1u-gBgtObq2pVz7/view?usp=sharing) or [here](https://archive.org/details/duet8iso3dstands).
 
 # **IF YOU HAVE A DUET, YOU ALREADY HAVE THE NDI HX LICENSE, AND IT’S ACTIVATED!**
 
