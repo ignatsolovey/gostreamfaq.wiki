@@ -9,14 +9,14 @@ A slightly obsolete official manual by Osee is [here](https://drive.google.com/f
 
 # [How to connect to OBS in Windows](https://github.com/ignatsolovey/gostreamfaq/wiki/Q03.-PC-CONNECTION%3F-Can-I-connect-my-Deck-Duet-to-a-computer%3F-Can-I-use-it-with-OBS,-vMix,-Resolume,-Zoom,-MS-Teams,-Google-Meet,-Jitsi-Meet-or-other-software-and-services%3F#How-to-connect-gostream-to-obs-in-windows).
 
-# _Windows_ software for Deck/Duet [here](https://dyor.ru/gsdwinsoft120installer.zip) | for Duet 8 ISO [here](https://drive.google.com/file/d/1VbUaIRDtvGS_DarosU3LMgTjdAl2b9y6/view). 
+# _Windows_ software for Deck/Duet/Duet 8 ISO [here](https://drive.usercontent.google.com/download?id=1o12Q3jlQtADIOHfyjlKdx-46tBpLfFDP&export=download&authuser=0). 
 # _Mac software_ for Deck/Duet [here](https://dyor.ru/gsdmacsoft120installer.zip) | for Duet 8 ISO [here](https://drive.google.com/file/d/1twtLSsD1JWAcwjvl4sBCIqjYByBpIzr2/view).
-# _Current firmware_ for Deck/Duet [here](https://drive.google.com/file/d/1LOIPKjejFUO636yCIAmCvjFo-d98OVS9/view)| for Duet 8 ISO [here](https://drive.google.com/file/d/1cuP9biJFTBphUOOKy_qWt7u_Kg7uQX1Y/view).
+# _Current firmware 2.3.1_ for Deck/Duet [here](https://drive.google.com/file/d/1_BBwvNv9qZAF0HfiaAmKStOq959HCmMc/view)| 2.0.0 for Duet 8 ISO [here](https://drive.google.com/file/d/1cuP9biJFTBphUOOKy_qWt7u_Kg7uQX1Y/view).
 # Guide in [Q12](https://github.com/ignatsolovey/gostreamfaq/wiki/Q12.-FIRMWARE-UPDATES!-I-have-errors-while-doing-a-firmware-upgrade-despite-following-the-recommendation-of-using-a-smaller-card-formatted-as-FAT32.-What%E2%80%99s-wrong%3F) and [Q13](https://github.com/ignatsolovey/gostreamfaq/wiki/Q13.-PC-MAC-SOFTWARE!-Is-there-a-PC-Mac-Android-iOS-software-to-control-the-GoStream-Deck,-equivalent-to-ATEM-Software-control%3F-Are-Elgato-Streamdeck-and-Bitfocus-Companion-supported%3F-I-also-would-like-something-like-MixEffect-or-at-least-some-other-way-to-control-my-Deck-wirelessly-from-a-tablet-or-a-smartphone.).
 
 Click blue links to download. Current firmware is required to use the software. 
 
- # THE SOFTWARE DOES NOT AND WILL NOT SHOW VIDEO FEED OR MULTIVIEW 
+ # THE SOFTWARE DOES NOT AND WILL NOT SHOW VIDEO FEED OR MULTIVIEW. It shows only real-time audio levels in the Audio panel. 
 
 🔧🔵 Official STL files for 3D-printed stands for the Deck/Duet [here](https://dyor.ru/GoStreamStands.zip) or [here](https://drive.google.com/file/d/1iQfEn3DiGDgckFAsnTC1NQEaRKPjBdEH/view), or [here](https://archive.org/details/go-stream-stands) (free of charge, may need some tweaking). 
 
@@ -26,11 +26,11 @@ Click blue links to download. Current firmware is required to use the software.
 
 🔧🎱 **Duet 8 ISO official stand** [here](https://drive.google.com/file/d/1DBznkPmCyoDeiLLxS1u-gBgtObq2pVz7/view?usp=sharing) or [here](https://archive.org/details/duet8iso3dstands).
 
-# **IF YOU HAVE A DUET, YOU ALREADY HAVE THE NDI HX LICENSE, AND IT’S ACTIVATED!**
+# **IF YOU HAVE A DUET OR DUET 8 ISO, YOU ALREADY HAVE THE NDI HX LICENSE, AND IT’S ACTIVATED!**
 
-Tricaster, BirdDog, vMix, OBS, ProPresenter, FreeShow send only Full NDI that GoStream doesn’t and won’t understand. 
+Tricaster, BirdDog, vMix, OBS, ProPresenter, FreeShow send only Full NDI that GoStreams don’t and won’t understand. 
 
-# Videos for beginners:
+# Videos for beginners (with previous firmware versions, so a bit obsolete):
 [Duet overview/howto by Aaron Parecki](https://youtu.be/hRGHLtfAwjQ) (42 minutes) 
 
 [Curtis Judd on the Deck Kit](https://youtu.be/4BHCcVTiRyU) (18 minutes; software and NDI HX overviews) 
@@ -43,7 +43,7 @@ Tricaster, BirdDog, vMix, OBS, ProPresenter, FreeShow send only Full NDI that Go
 
 ***
 
-Devices here are also called GSD or the Deck, or the Duet. 
+Devices here are also called GSD, or Deck, Duet, D8 
  
 GoStream X3 is not meant to be sold outside China, so it is not actually covered in this FAQ (yet). 
 
@@ -62,4 +62,4 @@ Estas perguntas frequentes existem apenas em inglês. Não conheço bem o portug
 
 [Duet Video Anleitung auf Deutsch von Wolfgang Bogler.](https://www.facebook.com/share/v/WEJiZGmt4mSx2Dxx/?mibextid=oFDknk)
 
-На русскоязычную версию документации спроса пока не наблюдается. Уточняющие вопросы по-русски и на других славянских языках можно задавать мне напрямую в личку на ФБ или в Telegram (@dyorr). Начиная с прошивки 2.1.3 есть русскоязычное меню, исправленное в последующих версиях. [Подробный русскоязычный видеообзор от Кирилла Носова](https://youtu.be/5pxG9n4Hmd8). Подпишитесь на канал: [t.me/oseegostream](http://t.me/oseegostream)
+На русскоязычную версию документации спроса пока не наблюдается. Уточняющие вопросы по-русски и на других славянских языках можно задавать мне напрямую в личку на ФБ или в Telegram (@dyorr). Начиная с прошивки 2.1.3 есть русскоязычное меню, полностью исправленное в версии 2.3.1. [Подробный русскоязычный видеообзор от Кирилла Носова, прошивка 2.1.4](https://youtu.be/5pxG9n4Hmd8). Подпишитесь на канал: [t.me/oseegostream](http://t.me/oseegostream)
