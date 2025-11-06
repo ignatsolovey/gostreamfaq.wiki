@@ -10,8 +10,8 @@ A slightly obsolete official manual by Osee is [here](https://drive.google.com/f
 # [How to connect to OBS in Windows](https://github.com/ignatsolovey/gostreamfaq/wiki/Q03.-PC-CONNECTION%3F-Can-I-connect-my-Deck-Duet-to-a-computer%3F-Can-I-use-it-with-OBS,-vMix,-Resolume,-Zoom,-MS-Teams,-Google-Meet,-Jitsi-Meet-or-other-software-and-services%3F#How-to-connect-gostream-to-obs-in-windows).
 
 # _Windows_ software for Deck/Duet/Duet 8 ISO [here](https://drive.usercontent.google.com/download?id=1o12Q3jlQtADIOHfyjlKdx-46tBpLfFDP&export=download&authuser=0). 
-# _Mac software_ for Deck/Duet [here](https://dyor.ru/gsdmacsoft120installer.zip) | for Duet 8 ISO [here](https://drive.google.com/file/d/1twtLSsD1JWAcwjvl4sBCIqjYByBpIzr2/view).
-# _Current firmware 2.3.1_ for Deck/Duet [here](https://drive.google.com/file/d/1_BBwvNv9qZAF0HfiaAmKStOq959HCmMc/view)| 2.0.0 for Duet 8 ISO [here](https://drive.google.com/file/d/1cuP9biJFTBphUOOKy_qWt7u_Kg7uQX1Y/view).
+# _Mac software_ for Deck/Duet/Duet 8 ISO [here](https://drive.usercontent.google.com/download?id=1MNbdhDujJlppUnQOyM1ujmL0vU0c0CSa&export=download&authuser=0).
+# _Current firmware 2.3.1_ for Deck/Duet [here](https://drive.google.com/file/d/1_BBwvNv9qZAF0HfiaAmKStOq959HCmMc/view) | 2.0.0 for Duet 8 ISO [here](https://drive.google.com/file/d/1cuP9biJFTBphUOOKy_qWt7u_Kg7uQX1Y/view).
 # Guide in [Q12](https://github.com/ignatsolovey/gostreamfaq/wiki/Q12.-FIRMWARE-UPDATES!-I-have-errors-while-doing-a-firmware-upgrade-despite-following-the-recommendation-of-using-a-smaller-card-formatted-as-FAT32.-What%E2%80%99s-wrong%3F) and [Q13](https://github.com/ignatsolovey/gostreamfaq/wiki/Q13.-PC-MAC-SOFTWARE!-Is-there-a-PC-Mac-Android-iOS-software-to-control-the-GoStream-Deck,-equivalent-to-ATEM-Software-control%3F-Are-Elgato-Streamdeck-and-Bitfocus-Companion-supported%3F-I-also-would-like-something-like-MixEffect-or-at-least-some-other-way-to-control-my-Deck-wirelessly-from-a-tablet-or-a-smartphone.).
 
 Click blue links to download. Current firmware is required to use the software. 
