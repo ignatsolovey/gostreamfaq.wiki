@@ -11,7 +11,7 @@ A slightly obsolete official manual by Osee is [here](https://drive.google.com/f
 
 # _Windows_ software for Deck/Duet/Duet 8 ISO [here](https://drive.usercontent.google.com/download?id=1BFmvcanTP4pp_v1ke0dR6VaPVgOA6fV1). 
 # _Mac software_ for Deck/Duet/Duet 8 ISO [here](https://drive.usercontent.google.com/download?id=1fVwd5YBAyUtVYG43lv7Dj4mptYEctXj8).
-# _Current firmware 2.4.0_ for Deck/Duet [here](https://drive.usercontent.google.com/download?id=1j6swc6LJ0NnYraKL3FTv6FFG0eWNM42P) | 2.1.0 for Duet 8 ISO [here](https://drive.usercontent.google.com/download?id=1c_40uj0tPbQgbuDtK4o_IzNeyZDwereW).
+# _Current firmware 2.4.1_ for Deck/Duet [here](https://drive.usercontent.google.com/download?id=1fmnU-672zzfnHa0dSapEhrrn60JKF7yG) | 2.1.0 for Duet 8 ISO [here](https://drive.usercontent.google.com/download?id=1c_40uj0tPbQgbuDtK4o_IzNeyZDwereW).
 # Guide in [Q12](https://github.com/ignatsolovey/gostreamfaq/wiki/Q12.-FIRMWARE-UPDATES!-I-have-errors-while-doing-a-firmware-upgrade-despite-following-the-recommendation-of-using-a-smaller-card-formatted-as-FAT32.-What%E2%80%99s-wrong%3F) and [Q13](https://github.com/ignatsolovey/gostreamfaq/wiki/Q13.-PC-MAC-SOFTWARE!-Is-there-a-PC,-Mac,-Android,-iOS-software-to-control-a-GoStream,-equivalent-to-ATEM-Software-Control%3F-Are-Elgato-Streamdeck-and-Bitfocus-Companion-supported%3F-I-also-would-like-something-like-MixEffect-or-at-least-some-other-way-to-control-my-Deck-wirelessly-from-a-tablet-or-a-smartphone.).
 
 Click blue links to download. Current firmware is required to use the software. 
