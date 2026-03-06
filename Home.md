@@ -1,6 +1,5 @@
 Welcome to Osee GoStream video switchers FAQ by Ignat Solovey!
 This wiki contains frequently asked questions, answers, tips and solutions to common problems.
-Currently the FAQ author can be found on Facebook as Egon Nachtigal because the original profile was suspended by Meta AI for dubious reasons.
 
 Table of contents is on the right in Pages section.
 
@@ -45,12 +44,16 @@ Tricaster, BirdDog, vMix, OBS, ProPresenter, FreeShow send only Full NDI that Go
 
 Devices here are also called GSD, or Deck, Duet, D8 
  
-GoStream X3 is not meant to be sold outside China, so it is not actually covered in this FAQ (yet). 
+GoStream X3 (discontinued) is not meant to be sold outside China, so it is not actually covered in this FAQ.
+GoStream Deck 4K is not meant to be sold outside China, Vietnam and Indonesia, so it is not actually covered in this FAQ either (yet).
 
 GoStream M2 info is [here (Q60)](https://github.com/ignatsolovey/gostreamfaq/wiki/Q60.-GoStream-M2%3F-What-is-it-and-what-can-it-do%3F).   
 OBS, vMix, ProPresenter, H2R Graphics, Overlays Uno, Bitfocus Companion, restreaming services, YouTube, Vimeo, Zoom, MS Teams, Google Meet, Rumble, Dailymotion, Xsplit, Streamyard, Facecast, Facebook, Blackmagic and Roland devices, sound boards, wireless video transmission, monitors, microphones and other things not directly related to Osee GoStream devices are beyond the scope of this document unless partially covered here. The author is neither a clairvoyant nor a mind reader. 
 
 Statement of the conflict of interest: the author is involved with Osee Technology, Ltd., but not to a degree detrimental to fair judgment.  
+
+Osee Technology Ltd. as a company and device manufacturer assumes NO responsibility for any third-party apps, software, hardware or other products mentioned in this FAQ or elsewhere in conjunction with switchers and monitors, and is not liable for any malfunction or damage that may happen!
+
 
 The author is not involved with any other company mentioned in this document.
 
