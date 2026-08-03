@@ -49,7 +49,7 @@ Tricaster, BirdDog, vMix, OBS, ProPresenter, FreeShow send only Full NDI that Go
 
 ***
 
-Devices here are also called GSD, or Deck, Duet, D8 
+Devices here are also called GSD, or Deck, Duet, D8, Omni, O12. 
  
 GoStream X3 (discontinued) is not meant to be sold outside China, so it is not actually covered in this FAQ.
 GoStream Deck 4K is not meant to be sold outside China, Vietnam and Indonesia, so it is not actually covered in this FAQ either (yet).
@@ -63,6 +63,9 @@ Osee Technology Ltd. as a company and device manufacturer assumes NO responsibil
 
 
 The author is not involved with any other company mentioned in this document.
+
+**Osee Technology Ltd. as a company and device manufacturer assumes NO responsibility for any third-party apps, software, hardware or other third-party products mentioned in this FAQ or elsewhere in conjunction with switchers and monitors, and is not liable for any malfunction or damage that may happen!**
+
 
 Estas preguntas frecuentes existen solo en inglés. No sé español lo suficiente como para escribir textos tan complejos. [Breve repaso al Gostream Duet](https://youtu.be/Acss-y3xIGM) en castellano (10 minutos).
 
