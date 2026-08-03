@@ -29,7 +29,7 @@ Click blue links to download. Current firmware is required to use the software.
 
 Tricaster, BirdDog, vMix, OBS, ProPresenter, FreeShow send only Full NDI that GoStreams don’t and won’t understand. 
 
-# SIMPLE and EASY starter guide series to Live Streaming by Richard Oosthuizen\
+# SIMPLE and EASY starter guide series to Live Streaming by Richard Oosthuizen
 [Part 1: How to Stream (Understanding how it works)](https://youtu.be/EdiyHXVr7b0)\
 [Part 2: Stream Key and Camera Setup](https://youtu.be/UaBx999NHGE)\
 [Part 3: Setting Up Sound](https://youtu.be/w8C9V8bXRKA)\ 
