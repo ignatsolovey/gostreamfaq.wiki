@@ -59,9 +59,6 @@ OBS, vMix, ProPresenter, H2R Graphics, Overlays Uno, Bitfocus Companion, restrea
 
 Statement of the conflict of interest: the author is involved with Osee Technology, Ltd., but not to a degree detrimental to fair judgment.  
 
-Osee Technology Ltd. as a company and device manufacturer assumes NO responsibility for any third-party apps, software, hardware or other products mentioned in this FAQ or elsewhere in conjunction with switchers and monitors, and is not liable for any malfunction or damage that may happen!
-
-
 The author is not involved with any other company mentioned in this document.
 
 **Osee Technology Ltd. as a company and device manufacturer assumes NO responsibility for any third-party apps, software, hardware or other third-party products mentioned in this FAQ or elsewhere in conjunction with switchers and monitors, and is not liable for any malfunction or damage that may happen!**
