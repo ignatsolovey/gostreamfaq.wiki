@@ -27,7 +27,7 @@ Click blue links to download. Current firmware is required to use the software.
 
 # **IF YOU HAVE A DUET OR DUET 8 ISO, YOU ALREADY HAVE THE NDI HX LICENSE, AND IT’S ACTIVATED!**
 
-Tricaster, BirdDog, vMix, OBS, ProPresenter, FreeShow send only Full NDI that GoStreams don’t and won’t understand. 
+Tricaster, BirdDog, vMix, OBS, ProPresenter, FreeShow send only Full NDI that GoStreams don’t and won’t understand over network. Omni 12 ISO can accept Full NDI with an intermediary computer software into HDMI input 8.
 
 # SIMPLE and EASY starter guide series to Live Streaming by Richard Oosthuizen
 [Part 1: How to Stream (Understanding how it works)](https://youtu.be/EdiyHXVr7b0)\
