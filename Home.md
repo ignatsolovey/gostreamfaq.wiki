@@ -52,7 +52,7 @@ Tricaster, BirdDog, vMix, OBS, ProPresenter, FreeShow send only Full NDI that Go
 Devices here are also called GSD, or Deck, Duet, D8, Omni, O12. 
  
 GoStream X3 (discontinued) is not meant to be sold outside China, so it is not actually covered in this FAQ.
-GoStream Deck 4K is not meant to be sold outside China, Vietnam and Indonesia, so it is not actually covered in this FAQ either (yet).
+GoStream Deck 4K is not meant to be sold outside China, Vietnam and Indonesia, it is covered in [Q82](https://github.com/ignatsolovey/gostreamfaq/wiki/Q82.-What-is-GoStream-Deck-4K%3F-Is-it-real%3F) of this FAQ.
 
 GoStream M2 info is [here (Q60)](https://github.com/ignatsolovey/gostreamfaq/wiki/Q60.-GoStream-M2%3F-What-is-it-and-what-can-it-do%3F).   
 OBS, vMix, ProPresenter, H2R Graphics, Overlays Uno, Bitfocus Companion, restreaming services, YouTube, Vimeo, Zoom, MS Teams, Google Meet, Rumble, Dailymotion, Xsplit, Streamyard, Facecast, Facebook, Blackmagic and Roland devices, sound boards, wireless video transmission, monitors, microphones and other things not directly related to Osee GoStream devices are beyond the scope of this document unless partially covered here. The author is neither a clairvoyant nor a mind reader. 
