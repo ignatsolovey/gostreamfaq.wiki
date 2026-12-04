@@ -3,15 +3,14 @@ This wiki contains frequently asked questions, answers, tips and solutions to co
 
 Table of contents is on the right in Pages section.
 
-Firmware versions covered: 2.4.1 for Deck/Duet, 2.1.0 for Duet 8 ISO, 1.0.1 for Deck 4K, 1.1.3 for Omni 12 ISO. Do update if you have an earlier firmware, otherwise you're missing out on lots of useful improvements and stability fixes.\
-A slightly obsolete official manual by Osee is [here](https://drive.google.com/file/d/1TEIYqr3yheDNyGu0rw3sKRhIE6z4soHR/view?usp=sharing). 
+Firmware versions covered: 2.4.1 for Deck/Duet, 2.1.0 for Duet 8 ISO, 1.0.1 for Deck 4K, 2.0.1 for Omni 12 ISO. Do update if you have an earlier firmware, otherwise you're missing out on lots of useful improvements and stability fixes.\
+A slightly obsolete Deck/Duet official manual by Osee is [here](https://drive.google.com/file/d/1TEIYqr3yheDNyGu0rw3sKRhIE6z4soHR/view?usp=sharing). 
 
 # [How to connect to OBS in Windows](https://github.com/ignatsolovey/gostreamfaq/wiki/Q03.-PC-CONNECTION%3F-Can-I-connect-my-Deck-Duet-to-a-computer%3F-Can-I-use-it-with-OBS,-vMix,-Resolume,-Zoom,-MS-Teams,-Google-Meet,-Jitsi-Meet-or-other-software-and-services%3F#How-to-connect-gostream-to-obs-in-windows).
 
-# _Windows_ software for Deck/Duet/Duet 8 ISO [here](https://drive.usercontent.google.com/download?id=1BFmvcanTP4pp_v1ke0dR6VaPVgOA6fV1). 
-# _Mac software_ for Deck/Duet/Duet 8 ISO [here](https://drive.usercontent.google.com/download?id=1fVwd5YBAyUtVYG43lv7Dj4mptYEctXj8).
-# _Current firmware 2.4.1_ for Deck/Duet [here](https://drive.usercontent.google.com/download?id=1fmnU-672zzfnHa0dSapEhrrn60JKF7yG) | 2.1.0 for Duet 8 ISO [here](https://drive.usercontent.google.com/download?id=1c_40uj0tPbQgbuDtK4o_IzNeyZDwereW).
-# Guide in [Q12](https://github.com/ignatsolovey/gostreamfaq/wiki/Q12.-FIRMWARE-UPDATES!-I-have-errors-while-doing-a-firmware-upgrade-despite-following-the-recommendation-of-using-a-smaller-card-formatted-as-FAT32.-What%E2%80%99s-wrong%3F) and [Q13](https://github.com/ignatsolovey/gostreamfaq/wiki/Q13.-PC-MAC-SOFTWARE!-Is-there-a-PC,-Mac,-Android,-iOS-software-to-control-a-GoStream,-equivalent-to-ATEM-Software-Control%3F-Are-Elgato-Streamdeck-and-Bitfocus-Companion-supported%3F-I-also-would-like-something-like-MixEffect-or-at-least-some-other-way-to-control-my-Deck-wirelessly-from-a-tablet-or-a-smartphone.).
+# Current software always [here](https://osee-tech.com/pages/gostream-pc-software).
+# Current firmware always [here](https://osee-tech.com/pages/gostream-firmware) 
+# Guide: official [here](https://osee-tech.com/blogs/userguides/ug-how-to-update-the-firmware-on-your-gostream) or in [Q12](https://github.com/ignatsolovey/gostreamfaq/wiki/Q12.-FIRMWARE-UPDATES!-I-have-errors-while-doing-a-firmware-upgrade-despite-following-the-recommendation-of-using-a-smaller-card-formatted-as-FAT32.-What%E2%80%99s-wrong%3F) and [Q13](https://github.com/ignatsolovey/gostreamfaq/wiki/Q13.-PC-MAC-SOFTWARE!-Is-there-a-PC,-Mac,-Android,-iOS-software-to-control-a-GoStream,-equivalent-to-ATEM-Software-Control%3F-Are-Elgato-Streamdeck-and-Bitfocus-Companion-supported%3F-I-also-would-like-something-like-MixEffect-or-at-least-some-other-way-to-control-my-Deck-wirelessly-from-a-tablet-or-a-smartphone).
 
 Click blue links to download. Current firmware is required to use the software. 
 
