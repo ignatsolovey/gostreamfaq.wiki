@@ -9,7 +9,7 @@ A slightly obsolete Deck/Duet official manual by Osee is [here](https://drive.go
 # [How to connect to OBS in Windows](https://github.com/ignatsolovey/gostreamfaq/wiki/Q03.-PC-CONNECTION%3F-Can-I-connect-my-Deck-Duet-to-a-computer%3F-Can-I-use-it-with-OBS,-vMix,-Resolume,-Zoom,-MS-Teams,-Google-Meet,-Jitsi-Meet-or-other-software-and-services%3F#How-to-connect-gostream-to-obs-in-windows).
 
 # Current software always [here](https://osee-tech.com/pages/gostream-pc-software).
-# Current firmware always [here](https://osee-tech.com/pages/gostream-firmware) 
+# Current firmware always [here](https://osee-tech.com/pages/gostream-firmware). 
 # Guide: official [here](https://osee-tech.com/blogs/userguides/ug-how-to-update-the-firmware-on-your-gostream) or in [Q12](https://github.com/ignatsolovey/gostreamfaq/wiki/Q12.-FIRMWARE-UPDATES!-I-have-errors-while-doing-a-firmware-upgrade-despite-following-the-recommendation-of-using-a-smaller-card-formatted-as-FAT32.-What%E2%80%99s-wrong%3F) and [Q13](https://github.com/ignatsolovey/gostreamfaq/wiki/Q13.-PC-MAC-SOFTWARE!-Is-there-a-PC,-Mac,-Android,-iOS-software-to-control-a-GoStream,-equivalent-to-ATEM-Software-Control%3F-Are-Elgato-Streamdeck-and-Bitfocus-Companion-supported%3F-I-also-would-like-something-like-MixEffect-or-at-least-some-other-way-to-control-my-Deck-wirelessly-from-a-tablet-or-a-smartphone).
 
 Click blue links to download. Current firmware is required to use the software. 
