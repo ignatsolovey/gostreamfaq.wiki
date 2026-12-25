@@ -3,14 +3,19 @@ This wiki contains frequently asked questions, answers, tips and solutions to co
 
 Table of contents is on the right in Pages section.
 
-Firmware versions covered: 2.4.1 for Deck/Duet, 2.1.0 for Duet 8 ISO, 1.0.1 for Deck 4K, 2.0.1 for Omni 12 ISO. Do update if you have an earlier firmware, otherwise you're missing out on lots of useful improvements and stability fixes.\
-A slightly obsolete Deck/Duet official manual by Osee is [here](https://drive.google.com/file/d/1TEIYqr3yheDNyGu0rw3sKRhIE6z4soHR/view?usp=sharing). 
+Firmware versions covered: 2.4.1 for Deck/Duet, 2.1.0 for Duet 8 ISO, 1.0.1 for Deck 4K, 2.0.1 for Omni 12 ISO. Do update if you have an earlier firmware, otherwise you're missing out on lots of useful improvements and stability fixes.
+
+**RECOVER LOST RECORDINGS** (\*.TMP) **AFTER POWER LOSS:** [**Q48**](https://github.com/ignatsolovey/gostreamfaq/wiki/Q48.-BROKEN-FILES!-There-was-a-power-loss-while-I-was-recording-and-the-recording-is-lost.-Is-there-a-way-to-recover-it%3F), use Untrunc (Windows only)\
+**STUCK PREVIEW?** [**Q75**](https://github.com/ignatsolovey/gostreamfaq/wiki/Q75.-My-Preview-is-stuck-on-one-input-and-won't-switch,-what-to-do%3F) (disable the Chroma Key sampler)
+
+A slightly obsolete Deck/Duet official manual by Osee is [here](https://drive.google.com/file/d/1TEIYqr3yheDNyGu0rw3sKRhIE6z4soHR/view?usp=sharing).\
+Duet 8 ISO official manual [here](https://cdn.shopify.com/s/files/1/0601/0041/1549/files/GoStream_-English_Manual-V010000-2025.05.16.pdf?v=1747797328). Omni 12 ISO manual [here](https://cdn.shopify.com/s/files/1/0601/0041/1549/files/GoStream_Omni_12_ISO_-English_Manual-V010000-2026.06.23_-_0715.pdf?v=1784188964).
 
 # [How to connect to OBS in Windows](https://github.com/ignatsolovey/gostreamfaq/wiki/Q03.-PC-CONNECTION%3F-Can-I-connect-my-Deck-Duet-to-a-computer%3F-Can-I-use-it-with-OBS,-vMix,-Resolume,-Zoom,-MS-Teams,-Google-Meet,-Jitsi-Meet-or-other-software-and-services%3F#How-to-connect-gostream-to-obs-in-windows).
 
-# Current software always [here](https://osee-tech.com/pages/gostream-pc-software).
-# Current firmware always [here](https://osee-tech.com/pages/gostream-firmware). 
-# Guide: official [here](https://osee-tech.com/blogs/userguides/ug-how-to-update-the-firmware-on-your-gostream) or in [Q12](https://github.com/ignatsolovey/gostreamfaq/wiki/Q12.-FIRMWARE-UPDATES!-I-have-errors-while-doing-a-firmware-upgrade-despite-following-the-recommendation-of-using-a-smaller-card-formatted-as-FAT32.-What%E2%80%99s-wrong%3F) and [Q13](https://github.com/ignatsolovey/gostreamfaq/wiki/Q13.-PC-MAC-SOFTWARE!-Is-there-a-PC,-Mac,-Android,-iOS-software-to-control-a-GoStream,-equivalent-to-ATEM-Software-Control%3F-Are-Elgato-Streamdeck-and-Bitfocus-Companion-supported%3F-I-also-would-like-something-like-MixEffect-or-at-least-some-other-way-to-control-my-Deck-wirelessly-from-a-tablet-or-a-smartphone).
+# Software: [Windows](https://drive.usercontent.google.com/download?id=1BFmvcanTP4pp_v1ke0dR6VaPVgOA6fV1), [Mac](https://drive.usercontent.google.com/download?id=1fVwd5YBAyUtVYG43lv7Dj4mptYEctXj8). Current software always [here](https://osee-tech.com/pages/gostream-pc-software).
+# Current firmware always [here](https://osee-tech.com/pages/gostream-firmware). Duet 8 ISO [firmware](https://drive.usercontent.google.com/download?id=1c_40uj0tPbQgbuDtK4o_IzNeyZDwereW).
+# Guide: official [here](https://osee-tech.com/blogs/userguides/ug-how-to-update-the-firmware-on-your-gostream) or in [Q12](https://github.com/ignatsolovey/gostreamfaq/wiki/Q12.-FIRMWARE-UPDATES!-I-have-errors-while-doing-a-firmware-upgrade-despite-following-the-recommendation-of-using-a-smaller-card-formatted-as-FAT32.-What%E2%80%99s-wrong%3F) and [Q13](https://github.com/ignatsolovey/gostreamfaq/wiki/Q13.-PC-MAC-SOFTWARE!-Is-there-a-PC,-Mac,-Android,-iOS-software-to-control-the-GoStream-Deck,-equivalent-to-ATEM-Software-control%3F-Are-Elgato-Streamdeck-and-Bitfocus-Companion-supported%3F-I-also-would-like-something-like-MixEffect-or-at-least-some-other-way-to-control-my-Deck-wirelessly-from-a-tablet-or-a-smartphone.). [How-to video](https://youtu.be/0r9eCgpemgQ).
 
 Click blue links to download. Current firmware is required to use the software. 
 
@@ -24,9 +29,13 @@ Click blue links to download. Current firmware is required to use the software.
 
 🔧🎱 **Duet 8 ISO official stand** [here](https://drive.google.com/file/d/1DBznkPmCyoDeiLLxS1u-gBgtObq2pVz7/view?usp=sharing) or [here](https://archive.org/details/duet8iso3dstands).
 
-# **IF YOU HAVE A DUET OR DUET 8 ISO, YOU ALREADY HAVE THE NDI HX LICENSE, AND IT’S ACTIVATED!**
+# **IF YOU HAVE ANY DUET OR OMNI, YOU ALREADY HAVE THE NDI HX LICENSE, AND IT’S ACTIVATED!**
 
-Tricaster, BirdDog, vMix, OBS, ProPresenter, FreeShow send only Full NDI that GoStreams don’t and won’t understand over network. Omni 12 ISO can accept Full NDI with an intermediary computer software into HDMI input 8.
+Superlink TATU 4 is Duet made by Osee and rebadged for Brazil.
+
+Tricaster, BirdDog, vMix, OBS, ProPresenter, FreeShow, H2R Graphics v.3 send only Full NDI that GoStream doesn’t and won’t understand except Omni 12 ISO in particular conditions that are covered in [Q84a](https://github.com/ignatsolovey/gostreamfaq/wiki/Q84a.-How-does-Omni-12-ISO-work-with-Full-NDI-and-browser-source-for-overlays%3F).
+
+**Using microSD cards in adapters is not advised. Use normal full-size SDXC cards only.**
 
 # SIMPLE and EASY starter guide series to Live Streaming by Richard Oosthuizen
 [Part 1: How to Stream (Understanding how it works)](https://youtu.be/EdiyHXVr7b0)\
@@ -56,6 +65,8 @@ GoStream Deck 4K is not meant to be sold outside China, Vietnam and Indonesia, i
 GoStream M2 info is [here (Q60)](https://github.com/ignatsolovey/gostreamfaq/wiki/Q60.-GoStream-M2%3F-What-is-it-and-what-can-it-do%3F).   
 OBS, vMix, ProPresenter, H2R Graphics, Overlays Uno, Bitfocus Companion, restreaming services, YouTube, Vimeo, Zoom, MS Teams, Google Meet, Rumble, Dailymotion, Xsplit, Streamyard, Facecast, Facebook, Blackmagic and Roland devices, sound boards, wireless video transmission, monitors, microphones and other things not directly related to Osee GoStream devices are beyond the scope of this document unless partially covered here. The author is neither a clairvoyant nor a mind reader. 
 
+**Please pay attention while reading!**
+
 Statement of the conflict of interest: the author is involved with Osee Technology, Ltd., but not to a degree detrimental to fair judgment.  
 
 The author is not involved with any other company mentioned in this document.
@@ -71,4 +82,4 @@ Estas perguntas frequentes existem apenas em inglês. Não conheço bem o portug
 
 [Duet Video Anleitung auf Deutsch von Wolfgang Bogler.](https://www.facebook.com/share/v/WEJiZGmt4mSx2Dxx/?mibextid=oFDknk)
 
-На русскоязычную версию документации спроса пока не наблюдается. Уточняющие вопросы по-русски и на других славянских языках можно задавать мне напрямую в личку на ФБ или в Telegram (@dyorr). Начиная с прошивки 2.1.3 есть русскоязычное меню, полностью исправленное в версии 2.3.1. [Подробный русскоязычный видеообзор от Кирилла Носова, прошивка 2.1.4](https://youtu.be/5pxG9n4Hmd8). Подпишитесь на канал: [t.me/oseegostream](http://t.me/oseegostream)
+На русскоязычную версию документации спроса пока не наблюдается. Уточняющие вопросы по-русски и на других славянских языках можно задавать мне напрямую в личку Telegram (@dyorr). Начиная с прошивки 2.1.3 у Deck/Duet есть русскоязычное меню, полностью вылизанное в 2.4.1, русское меню у Omni 12 ISO в версии 2.0.1 и дальше. [Подробный русскоязычный видеообзор Deck от Кирилла Носова](https://youtu.be/5pxG9n4Hmd8) (прошивка 2.1.3, уже сильно устаревшая). Подпишитесь на канал: [t.me/oseegostream](http://t.me/oseegostream)
