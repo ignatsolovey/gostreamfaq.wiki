@@ -1,4 +1,5 @@
-Welcome to Osee GoStream video switchers FAQ by Ignat Solovey!
+# Osee GoStream Video Switchers FAQ by Ignat Solovey
+
 This wiki contains frequently asked questions, answers, tips and solutions to common problems.
 
 Table of contents is on the right in Pages section.
